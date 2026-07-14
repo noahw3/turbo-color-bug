@@ -1,0 +1,11 @@
+{
+  "name": "pkg-a",
+  "scripts": {
+    "build": "echo \"Building at the speed of Turbo.\" > output-file.txt && cat output-file.txt",
+    "lint": "echo \"Linted!\"",
+    "check-types": "node -e \"console.log('\\x1b[33mThis is Yellow\\x1b[0m')\" && sleep 20"
+  },
+  "dependencies": {
+    "tooling-config": "workspace:*"
+  }
+}

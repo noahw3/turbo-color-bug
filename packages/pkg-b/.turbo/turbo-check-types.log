@@ -1,0 +1,5 @@
+
+> pkg-b@ check-types /Users/noahwilson/repos/turbo-bug/packages/pkg-b
+> node -e "console.log('\x1b[34mThis is Blue\x1b[0m')" && sleep 20
+
+[34mThis is Blue[0m

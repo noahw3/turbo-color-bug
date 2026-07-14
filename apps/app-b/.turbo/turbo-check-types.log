@@ -1,0 +1,5 @@
+
+> app-b@ check-types /Users/noahwilson/repos/turbo-bug/apps/app-b
+> node -e "console.log('\x1b[32mThis is Green\x1b[0m')" && sleep 20
+
+[32mThis is Green[0m
